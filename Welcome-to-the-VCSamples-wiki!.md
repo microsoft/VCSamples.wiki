@@ -1,5 +1,3 @@
-# Welcome to the VCSamples wiki!
-
 ## Samples
 This repo contains all the VC++ samples available since 2008 and 2010
 We are migrating these samples to VC2015 (latest version so far).
