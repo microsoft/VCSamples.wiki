@@ -13,7 +13,7 @@ Few documents for your migration:
 
 Migration 101, an introduction of the migration process
 
-How to make repro case, when you want to submit a issue in your code, without diffusing your code, here is an help to create simple repro case
+[Repro case guide](https://github.com/Microsoft/VCSamples/wiki/Repro-case-guide), when you want to submit a issue in your code, without diffusing your code, here is an help to create simple repro case
 
 Internal Compiler Error, when you hit an ICE, see this page to report the issue to the VC++ Compiler Team
 
