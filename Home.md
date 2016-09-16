@@ -11,7 +11,7 @@ This is not a substitute to MSDN documentation, the main entry point for migrati
 
 Few documents for your migration:
 
-Migration 101, an introduction of the migration process
+[Migration 101](https://github.com/Microsoft/VCSamples/wiki/Migration-issues-101), an introduction of the migration process
 
 [Repro case guide](https://github.com/Microsoft/VCSamples/wiki/Repro-case-guide), when you want to submit a issue in your code, without diffusing your code, here is an help to create simple repro case
 
