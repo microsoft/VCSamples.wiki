@@ -10,8 +10,11 @@ This repo contains few documents about VC++ migration.
 This is not a substitute to MSDN documentation, the main entry point for migration documentation is here: https://msdn.microsoft.com/en-us/library/dn986839.aspx
 
 Few documents for your migration:
+
 Migration 101, an introduction of the migration process
+
 How to make repro case, when you want to submit a issue in your code, without diffusing your code, here is an help to create simple repro case
+
 Internal Compiler Error, when you hit an ICE, see this page to report the issue to the VC++ Compiler Team
 
 
