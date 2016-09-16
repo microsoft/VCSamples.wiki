@@ -1,5 +1,3 @@
-# Migration issues 101 
-
 ## Intro 
 There are two places where incompatibilities arise: [1] in the toolset and [2] in the Visual C++ libraries. 
 
@@ -44,7 +42,7 @@ There is a breaking change in the Universal CRT, used by Visual Studio 2015 and 
 This breaking change is a result of some of the redesign work that went into the Universal CRT.  To provide partial link compatibility with object files (and libraries) compiled with older versions of the Microsoft C Runtime headers, we provide a library, legacy_stdio_definitions.lib, with Visual Studio 2015.  This library provides compatibility symbols for most of the functions and data exports that were removed from the Universal CRT.  The set of compatibility symbols provided by legacy_stdio_definitions.lib is sufficient to satisfy most dependencies, including all of the dependencies in libraries included in the Windows SDK.  However, there are some symbols that were removed from the Universal CRT for which it is not possible to provide compatibility symbols like this.  These symbols include some functions (e.g., __iob_func) and the data exports (e.g., __imp___iob, __imp___pctype, __imp___mb_cur_max). 
 
 
-## If you have a static library that was built with an older version of the C Runtime headers, we would recommend the following actions (in this order): 
+### If you have a static library that was built with an older version of the C Runtime headers, we would recommend the following actions (in this order): 
 
 
 (1) Rebuild the static library using Visual C++ 2015 and the Universal CRT headers to support linking with the Universal CRT.  This is the fully supported (and thus best) option. 
