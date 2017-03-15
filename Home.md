@@ -13,6 +13,6 @@ Few documents for your migration:
 
 [Repro case guide](https://github.com/Microsoft/VCSamples/wiki/Repro-case-guide), when you want to submit a issue in your code, without diffusing your code, here is an help to create simple repro case
 
-[Internal Compiler Error](http://compilercrash/), when you hit an ICE, see this page to report the issue to the VC++ Compiler Team
+[Internal Compiler Error](https://docs.microsoft.com/en-us/cpp/how-to-report-a-problem-with-the-visual-cpp-toolset), when you hit an ICE, see this page to report the issue to the VC++ Compiler Team
 
 
